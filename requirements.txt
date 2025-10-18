@@ -1,0 +1,33 @@
+# Core Streamlit and deps
+streamlit>=1.36.0,<1.51.0
+python-dotenv>=1.0.1
+
+# LangChain (v2 API) + split packages
+langchain>=0.2.12,<0.3
+langchain-community>=0.2.9,<0.3
+langchain-text-splitters>=0.2.2,<0.3
+langchain-openai>=0.1.25,<0.2
+
+# OpenAI SDK
+openai>=1.45.0,<2.0.0
+
+# Vector store
+faiss-cpu>=1.8.0
+
+# URL loading & parsing
+unstructured>=0.15.8,<0.16
+python-magic-bin>=0.4.14; platform_system=="Windows"
+python-magic>=0.4.27; platform_system!="Windows"
+lxml>=5.2.1
+beautifulsoup4>=4.12.3
+requests>=2.32.0
+
+# Tokenizer
+tiktoken>=0.7.0
+
+# --- Compatibility fixes ---
+numpy>=1.26.4,<2.0
+numexpr>=2.8.7,<2.10
+pydantic>=2.7.0,<3.0
+pydantic-core>=2.16.3,<3.0
+protobuf>=4.24.0,<6.0
