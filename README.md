@@ -20,7 +20,7 @@ This project demonstrates practical use of **LLM-powered document retrieval**, *
 
 ## 🌐 Live Demo
 
-▶️ **YouTube Demo:** [Watch Here](https://www.youtube.com/watch?v=YOUR_VIDEO_ID)
+▶️ **YouTube Demo:** [Watch Here](https://youtu.be/XPfo9zgLo1s)
 
 
 
@@ -54,7 +54,7 @@ This project demonstrates practical use of **LLM-powered document retrieval**, *
 
 ```bash
 # 1️⃣ Clone the repository
-git clone https://github.com/yourusername/InfoScopeAI.git
+git clone https://github.com/Ovi-Poddar/InfoScope-AI.git
 cd InfoScopeAI
 
 # 2️⃣ Install dependencies
@@ -62,3 +62,4 @@ pip install -r requirements.txt
 
 # 3️⃣ Run the Streamlit app
 streamlit run app.py
+
